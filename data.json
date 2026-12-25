@@ -1,56 +1,56 @@
 {
-    "last_updated": "2026-12-25 03:38:27",
+    "last_updated": "2026-12-26 03:25:20",
     "predictions": {
         "lotto": {
             "name": "大樂透",
-            "next_draw": "下期開獎 2026/12/25(五)",
+            "next_draw": "下期開獎 2026/12/29(二)",
             "numbers": [
                 {
-                    "number": 1,
-                    "probability": 0.18993627120552697,
-                    "omission": 2,
-                    "count_20": 4
-                },
-                {
-                    "number": 33,
-                    "probability": 0.1834285033636191,
-                    "omission": 0,
-                    "count_20": 6
-                },
-                {
-                    "number": 8,
-                    "probability": 0.1454580978819076,
-                    "omission": 1,
-                    "count_20": 4
-                },
-                {
                     "number": 19,
-                    "probability": 0.13796253997704366,
+                    "probability": 0.47134126984126984,
+                    "omission": 0,
+                    "count_20": 7
+                },
+                {
+                    "number": 23,
+                    "probability": 0.27824213531566455,
                     "omission": 1,
                     "count_20": 4
                 },
                 {
-                    "number": 29,
-                    "probability": 0.13796253997704366,
-                    "omission": 1,
-                    "count_20": 3
+                    "number": 48,
+                    "probability": 0.20440083834190623,
+                    "omission": 2,
+                    "count_20": 2
                 },
                 {
-                    "number": 37,
-                    "probability": 0.13796253997704366,
-                    "omission": 1,
+                    "number": 1,
+                    "probability": 0.19252931788928568,
+                    "omission": 0,
+                    "count_20": 2
+                },
+                {
+                    "number": 7,
+                    "probability": 0.19252931788928568,
+                    "omission": 0,
+                    "count_20": 4
+                },
+                {
+                    "number": 10,
+                    "probability": 0.13086900265483853,
+                    "omission": 0,
                     "count_20": 3
                 }
             ],
             "importance": {
-                "t_1": 0.13560335025569903,
-                "t_2": 0.13270968634870292,
-                "t_3": 0.1612213395224818,
-                "t_4": 0.1298150346767595,
-                "t_5": 0.13006246442716318,
-                "freq": 0.3105881247691936
+                "t_1": 0.13080992476275657,
+                "t_2": 0.1009985233654589,
+                "t_3": 0.156934390878162,
+                "t_4": 0.11913833086055509,
+                "t_5": 0.11879550472269138,
+                "freq": 0.37332332541037616
             },
-            "special": 4,
+            "special": 29,
             "style": "lotto"
         },
         "super_lotto": {
@@ -58,120 +58,120 @@
             "next_draw": "下期開獎 2026/12/28(一)",
             "numbers": [
                 {
-                    "number": 31,
-                    "probability": 0.24386109042424292,
+                    "number": 9,
+                    "probability": 0.26928050445770435,
+                    "omission": 1,
+                    "count_20": 4
+                },
+                {
+                    "number": 13,
+                    "probability": 0.196208694813958,
+                    "omission": 0,
+                    "count_20": 7
+                },
+                {
+                    "number": 2,
+                    "probability": 0.17526262600960524,
+                    "omission": 2,
+                    "count_20": 4
+                },
+                {
+                    "number": 12,
+                    "probability": 0.17295623609356103,
                     "omission": 0,
                     "count_20": 4
                 },
                 {
-                    "number": 2,
-                    "probability": 0.18819214806367535,
-                    "omission": 4,
-                    "count_20": 5
-                },
-                {
-                    "number": 5,
-                    "probability": 0.18819214806367535,
-                    "omission": 4,
-                    "count_20": 6
-                },
-                {
-                    "number": 10,
-                    "probability": 0.18819214806367535,
-                    "omission": 4,
+                    "number": 4,
+                    "probability": 0.1658105177622839,
+                    "omission": 7,
                     "count_20": 3
                 },
                 {
-                    "number": 20,
-                    "probability": 0.18819214806367535,
-                    "omission": 4,
-                    "count_20": 6
-                },
-                {
-                    "number": 3,
-                    "probability": 0.1722258418170824,
-                    "omission": 2,
+                    "number": 6,
+                    "probability": 0.1658105177622839,
+                    "omission": 14,
                     "count_20": 2
                 }
             ],
             "importance": {
-                "t_1": 0.12610419688501165,
-                "t_2": 0.13930893659413474,
-                "t_3": 0.13110765096244972,
-                "t_4": 0.1323589027067941,
-                "t_5": 0.13818567315516875,
-                "freq": 0.3329346396964411
+                "t_1": 0.17280153805176662,
+                "t_2": 0.14777791093140938,
+                "t_3": 0.1370968263978312,
+                "t_4": 0.12518341116317577,
+                "t_5": 0.13918529314299508,
+                "freq": 0.2779550203128219
             },
-            "special": 8,
+            "special": 3,
             "style": "super_lotto"
         },
         "daily_539": {
             "name": "今彩539",
-            "next_draw": "下期開獎 2026/12/25(五)",
+            "next_draw": "下期開獎 2026/12/26(六)",
             "numbers": [
                 {
-                    "number": 3,
-                    "probability": 0.2089960317460318,
-                    "omission": 0,
+                    "number": 6,
+                    "probability": 0.28468386453114286,
+                    "omission": 2,
                     "count_20": 4
                 },
                 {
                     "number": 2,
-                    "probability": 0.16300999800327007,
-                    "omission": 1,
-                    "count_20": 2
-                },
-                {
-                    "number": 20,
-                    "probability": 0.16300999800327007,
-                    "omission": 1,
-                    "count_20": 4
-                },
-                {
-                    "number": 29,
-                    "probability": 0.16300999800327007,
-                    "omission": 1,
+                    "probability": 0.15585635751320848,
+                    "omission": 3,
                     "count_20": 3
                 },
                 {
-                    "number": 4,
-                    "probability": 0.15223773435708077,
-                    "omission": 0,
-                    "count_20": 5
+                    "number": 18,
+                    "probability": 0.15585635751320848,
+                    "omission": 3,
+                    "count_20": 2
+                },
+                {
+                    "number": 24,
+                    "probability": 0.15585635751320848,
+                    "omission": 3,
+                    "count_20": 3
+                },
+                {
+                    "number": 25,
+                    "probability": 0.15585635751320848,
+                    "omission": 3,
+                    "count_20": 1
                 }
             ],
             "importance": {
-                "t_1": 0.12129186459821524,
-                "t_2": 0.14986880173641842,
-                "t_3": 0.18651660250396732,
-                "t_4": 0.10346216852633122,
-                "t_5": 0.15794659518369092,
-                "freq": 0.280913967451377
+                "t_1": 0.12389664744697808,
+                "t_2": 0.12930790012546145,
+                "t_3": 0.1526271143996968,
+                "t_4": 0.14526758992499872,
+                "t_5": 0.14143658179178445,
+                "freq": 0.3074641663110804
             },
             "special": null,
             "style": "daily_539"
         },
         "star_3": {
             "name": "3星彩",
-            "next_draw": "下期開獎 2026/12/25(五)",
+            "next_draw": "下期開獎 2026/12/26(六)",
             "numbers": [
                 {
-                    "number": 7,
-                    "probability": 0.15278414136157975,
-                    "omission": 5,
+                    "number": 2,
+                    "probability": 0.2084296020011081,
+                    "omission": 6,
                     "count_20": 3
                 },
                 {
-                    "number": 4,
-                    "probability": 0.22231813413909715,
-                    "omission": 6,
-                    "count_20": 1
+                    "number": 2,
+                    "probability": 0.1971687899414081,
+                    "omission": 11,
+                    "count_20": 4
                 },
                 {
-                    "number": 5,
-                    "probability": 0.3075273092631533,
-                    "omission": 7,
-                    "count_20": 1
+                    "number": 9,
+                    "probability": 0.2145974211668813,
+                    "omission": 14,
+                    "count_20": 4
                 }
             ],
             "importance": {
@@ -187,31 +187,31 @@
         },
         "star_4": {
             "name": "4星彩",
-            "next_draw": "下期開獎 2026/12/25(五)",
+            "next_draw": "下期開獎 2026/12/26(六)",
             "numbers": [
                 {
-                    "number": 1,
-                    "probability": 0.38240458400311017,
+                    "number": 9,
+                    "probability": 0.3282754118586852,
+                    "omission": 10,
+                    "count_20": 3
+                },
+                {
+                    "number": 2,
+                    "probability": 0.2583522361161479,
                     "omission": 7,
                     "count_20": 3
                 },
                 {
-                    "number": 4,
-                    "probability": 0.40231638969524774,
-                    "omission": 9,
-                    "count_20": 4
-                },
-                {
                     "number": 7,
-                    "probability": 0.40427116085224035,
-                    "omission": 7,
-                    "count_20": 4
-                },
-                {
-                    "number": 7,
-                    "probability": 0.30542820103431556,
-                    "omission": 7,
+                    "probability": 0.17073002361005235,
+                    "omission": 13,
                     "count_20": 0
+                },
+                {
+                    "number": 3,
+                    "probability": 0.3451923598703147,
+                    "omission": 13,
+                    "count_20": 1
                 }
             ],
             "importance": {
