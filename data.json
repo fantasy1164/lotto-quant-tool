@@ -1,56 +1,56 @@
 {
-    "last_updated": "2027-01-01 04:39:41",
+    "last_updated": "2027-01-02 04:59:01",
     "predictions": {
         "lotto": {
             "name": "大樂透",
-            "next_draw": "下期開獎 2027/01/01(五)",
+            "next_draw": "下期開獎 2027/01/05(二)",
             "numbers": [
                 {
-                    "number": 38,
-                    "probability": 0.1711951659451659,
-                    "omission": 0,
+                    "number": 35,
+                    "probability": 0.2540034105236601,
+                    "omission": 2,
+                    "count_20": 2
+                },
+                {
+                    "number": 13,
+                    "probability": 0.1572328956792755,
+                    "omission": 3,
+                    "count_20": 1
+                },
+                {
+                    "number": 31,
+                    "probability": 0.1572328956792755,
+                    "omission": 3,
                     "count_20": 3
                 },
                 {
+                    "number": 40,
+                    "probability": 0.1572328956792755,
+                    "omission": 3,
+                    "count_20": 1
+                },
+                {
                     "number": 3,
-                    "probability": 0.15602717780495534,
+                    "probability": 0.15718953587795387,
                     "omission": 0,
-                    "count_20": 2
-                },
-                {
-                    "number": 36,
-                    "probability": 0.15602717780495534,
-                    "omission": 0,
-                    "count_20": 1
-                },
-                {
-                    "number": 37,
-                    "probability": 0.15602717780495534,
-                    "omission": 0,
-                    "count_20": 2
-                },
-                {
-                    "number": 46,
-                    "probability": 0.15602717780495534,
-                    "omission": 0,
-                    "count_20": 1
+                    "count_20": 4
                 },
                 {
                     "number": 2,
-                    "probability": 0.15458236862003286,
-                    "omission": 2,
-                    "count_20": 6
+                    "probability": 0.12758669462039818,
+                    "omission": 1,
+                    "count_20": 5
                 }
             ],
             "importance": {
-                "t_1": 0.1416475898556263,
-                "t_2": 0.1242199960261921,
-                "t_3": 0.12616522462693314,
-                "t_4": 0.13047625710559888,
-                "t_5": 0.14467250516349237,
-                "freq": 0.33281842722215726
+                "t_1": 0.09996081209692162,
+                "t_2": 0.12051087835394056,
+                "t_3": 0.18238104654171122,
+                "t_4": 0.1503827145077667,
+                "t_5": 0.14772245712614532,
+                "freq": 0.2990420913735145
             },
-            "special": 6,
+            "special": 25,
             "style": "lotto"
         },
         "super_lotto": {
@@ -58,119 +58,119 @@
             "next_draw": "下期開獎 2027/01/04(一)",
             "numbers": [
                 {
-                    "number": 5,
-                    "probability": 0.178618406933872,
-                    "omission": 2,
-                    "count_20": 3
-                },
-                {
-                    "number": 15,
-                    "probability": 0.178618406933872,
-                    "omission": 2,
-                    "count_20": 2
-                },
-                {
                     "number": 18,
-                    "probability": 0.178618406933872,
-                    "omission": 2,
-                    "count_20": 3
-                },
-                {
-                    "number": 22,
-                    "probability": 0.178618406933872,
-                    "omission": 2,
-                    "count_20": 4
+                    "probability": 0.19739537944571603,
+                    "omission": 1,
+                    "count_20": 7
                 },
                 {
                     "number": 1,
-                    "probability": 0.173809971151265,
-                    "omission": 12,
+                    "probability": 0.1938244651206358,
+                    "omission": 2,
+                    "count_20": 7
+                },
+                {
+                    "number": 20,
+                    "probability": 0.1938244651206358,
+                    "omission": 2,
                     "count_20": 4
                 },
                 {
-                    "number": 3,
-                    "probability": 0.173809971151265,
-                    "omission": 8,
+                    "number": 32,
+                    "probability": 0.1938244651206358,
+                    "omission": 2,
+                    "count_20": 5
+                },
+                {
+                    "number": 4,
+                    "probability": 0.18457027318163025,
+                    "omission": 1,
+                    "count_20": 7
+                },
+                {
+                    "number": 13,
+                    "probability": 0.18457027318163025,
+                    "omission": 1,
                     "count_20": 5
                 }
             ],
             "importance": {
-                "t_1": 0.12406152492584756,
-                "t_2": 0.14284982908058,
-                "t_3": 0.1313914282614356,
-                "t_4": 0.15673858037366428,
-                "t_5": 0.10988506805796718,
-                "freq": 0.3350735693005054
+                "t_1": 0.13506182914115222,
+                "t_2": 0.14622171658453456,
+                "t_3": 0.14129406053609633,
+                "t_4": 0.1233485144926071,
+                "t_5": 0.1421173836342804,
+                "freq": 0.3119564956113292
             },
             "special": 5,
             "style": "super_lotto"
         },
         "daily_539": {
             "name": "今彩539",
-            "next_draw": "下期開獎 2027/01/01(五)",
+            "next_draw": "下期開獎 2027/01/02(六)",
             "numbers": [
                 {
-                    "number": 15,
-                    "probability": 0.3728013963161019,
+                    "number": 7,
+                    "probability": 0.3382503330003329,
+                    "omission": 2,
+                    "count_20": 4
+                },
+                {
+                    "number": 1,
+                    "probability": 0.22652239942188238,
+                    "omission": 0,
+                    "count_20": 2
+                },
+                {
+                    "number": 3,
+                    "probability": 0.13837245915850827,
+                    "omission": 1,
+                    "count_20": 4
+                },
+                {
+                    "number": 6,
+                    "probability": 0.13837245915850827,
                     "omission": 1,
                     "count_20": 3
                 },
                 {
-                    "number": 29,
-                    "probability": 0.22091059019173837,
-                    "omission": 0,
-                    "count_20": 4
-                },
-                {
-                    "number": 16,
-                    "probability": 0.15068390014053368,
-                    "omission": 0,
+                    "number": 12,
+                    "probability": 0.13837245915850827,
+                    "omission": 1,
                     "count_20": 2
-                },
-                {
-                    "number": 19,
-                    "probability": 0.15068390014053368,
-                    "omission": 0,
-                    "count_20": 2
-                },
-                {
-                    "number": 32,
-                    "probability": 0.15068390014053368,
-                    "omission": 0,
-                    "count_20": 3
                 }
             ],
             "importance": {
-                "t_1": 0.16167751984605014,
-                "t_2": 0.13697556258272828,
-                "t_3": 0.13888526781391772,
-                "t_4": 0.13252228457152734,
-                "t_5": 0.11722714047823343,
-                "freq": 0.31271222470754306
+                "t_1": 0.1596163604089683,
+                "t_2": 0.12941445631537932,
+                "t_3": 0.16187342470632451,
+                "t_4": 0.11082525533530842,
+                "t_5": 0.12693684720124537,
+                "freq": 0.3113336560327742
             },
             "special": null,
             "style": "daily_539"
         },
         "star_3": {
             "name": "3星彩",
-            "next_draw": "下期開獎 2027/01/01(五)",
+            "next_draw": "下期開獎 2027/01/02(六)",
             "numbers": [
                 {
+                    "number": 6,
+                    "probability": 0.22179426280479977,
+                    "omission": 11,
+                    "count_20": 0
+                },
+                {
                     "number": 7,
-                    "probability": 0.38965171509680946,
-                    "omission": 8,
+                    "probability": 0.34573640919564785,
+                    "omission": 1,
                     "count_20": 3
                 },
                 {
-                    "number": 0,
-                    "probability": 0.4323443602928625,
-                    "omission": 14,
-                    "count_20": 1
-                },
-                {
-                    "number": 7,
-                    "probability": 0.2892104536505333,
-                    "omission": 2,
+                    "number": 5,
+                    "probability": 0.2648652142636323,
+                    "omission": 11,
                     "count_20": 3
                 }
             ],
@@ -187,31 +187,31 @@
         },
         "star_4": {
             "name": "4星彩",
-            "next_draw": "下期開獎 2027/01/01(五)",
+            "next_draw": "下期開獎 2027/01/02(六)",
             "numbers": [
                 {
-                    "number": 9,
-                    "probability": 0.27598701287861005,
-                    "omission": 1,
-                    "count_20": 4
-                },
-                {
-                    "number": 8,
-                    "probability": 0.24140739904417646,
-                    "omission": 3,
-                    "count_20": 3
-                },
-                {
-                    "number": 8,
-                    "probability": 0.3421517739312988,
-                    "omission": 9,
+                    "number": 6,
+                    "probability": 0.27181502333299346,
+                    "omission": 6,
                     "count_20": 2
                 },
                 {
-                    "number": 5,
-                    "probability": 0.2432757002664605,
-                    "omission": 1,
-                    "count_20": 3
+                    "number": 7,
+                    "probability": 0.3250567404630359,
+                    "omission": 2,
+                    "count_20": 0
+                },
+                {
+                    "number": 3,
+                    "probability": 0.2862731070664958,
+                    "omission": 4,
+                    "count_20": 0
+                },
+                {
+                    "number": 9,
+                    "probability": 0.3237563576328544,
+                    "omission": 7,
+                    "count_20": 5
                 }
             ],
             "importance": {
